@@ -26,11 +26,11 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Cases](https://img.shields.io/badge/Dataset-100%20Workplace%20Drafts-00d4aa)](dataset.jsonl)
-[![Research](https://img.shields.io/badge/Canonical%20Leaderboard-zeroshot.now-6366f1)](https://zeroshot.now/research/rewrite-fidelity-benchmark)
+[![Research](https://img.shields.io/badge/Fidelity%20Guide-zeroshot.now-6366f1)](https://zeroshot.now/research/rewrite-fidelity-benchmark)
 
 An open-source, MIT-licensed **100-case Meaning & Fact-Preservation Evaluation Suite** for AI rewriters, writing assistants, and LLM prompts.
 
-Canonical research report & live leaderboard:
+Fidelity failure-modes guide:
 **[https://zeroshot.now/research/rewrite-fidelity-benchmark](https://zeroshot.now/research/rewrite-fidelity-benchmark)**
 
 ## What RFB-100 Measures
