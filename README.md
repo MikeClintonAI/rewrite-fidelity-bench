@@ -1,4 +1,28 @@
-# Rewrite Fidelity Benchmark (RFB-100)
+<!-- zeroshot-brand-header:start -->
+<div align="center">
+  <a href="https://zeroshot.now">
+    <img src="https://zeroshot.now/logo-512.png" alt="Zero Shot" width="88" height="88" />
+  </a>
+  <h1>Rewrite Fidelity Benchmark (RFB-100)</h1>
+  <p>
+    <a href="https://zeroshot.now"><img src="https://api.zeroshot.now/badge/lenses.svg" alt="Zero Shot 996 Lenses" /></a>
+    <a href="https://zeroshot.now/demo"><img src="https://img.shields.io/badge/Try_Live_Demo-zeroshot.now-00e5ff?style=flat&labelColor=0b0f17" alt="Try Live Demo" /></a>
+    <a href="https://api.zeroshot.now/mcp"><img src="https://img.shields.io/badge/MCP-Streamable_HTTP-ff2bd6?style=flat&labelColor=0b0f17" alt="Zero Shot MCP" /></a>
+  </p>
+  <p>
+    <a href="https://zeroshot.now"><strong>zeroshot.now</strong></a> ·
+    <a href="https://zeroshot.now/demo">Live Demo</a> ·
+    <a href="https://zeroshot.now/lenses">996 Lenses</a> ·
+    <a href="https://zeroshot.now/setup">Setup</a> ·
+    <a href="https://zeroshot.now/agents">MCP &amp; Agents</a>
+  </p>
+  <p>
+    <a href="https://zeroshot.now">
+      <img src="https://zeroshot.now/og-zeroshot.png" alt="Zero Shot — Transform text anywhere with one hotkey (Alt+Shift+Z)" width="760" />
+    </a>
+  </p>
+</div>
+<!-- zeroshot-brand-header:end -->
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Cases](https://img.shields.io/badge/Dataset-100%20Workplace%20Drafts-00d4aa)](dataset.jsonl)
